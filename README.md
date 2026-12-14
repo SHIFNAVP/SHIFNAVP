@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Shifna 👋
 
-<!--
-**SHIFNAVP/SHIFNAVP** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Entry-level cybersecurity enthusiast and B.Tech CSE graduate from Kerala, India.
+I learn offensive security by doing: CTF labs, recon, web exploitation and privilege escalation.
 
-Here are some ideas to get you started:
+## What I work with
+- *Recon & scanning:* Nmap, Nikto, Wireshark
+- *Web security:* Burp Suite, SQLmap, Hydra, OWASP Top 10
+- *Exploitation & cracking:* Metasploit, Hashcat
+- *Languages:* Python, Bash, C, C++, Java
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently
+- Completed Penetration Testing (CPT) training
+- Preparing for CEH
+- Writing up CTF and lab walkthroughs in ctf-writeups
+
+## Featured
+- Null Byte VulnHub write-up (coming soon)
+- BullShield: ML-based cyberbullying detection
+- Online Bicycle Rental System
+
+## Connect
+LinkedIn: linkedin.com/in/shifna-vp-0a32713b6
