@@ -11,7 +11,6 @@ I learn offensive security by doing: CTF labs, recon, web exploitation and privi
 
 ## Currently
 - Completed Penetration Testing (CPT) training
-- Preparing for CEH
 - Writing up CTF and lab walkthroughs in ctf-writeups
 
 ## Featured
